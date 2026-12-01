@@ -2,6 +2,10 @@
 
 A robot maze game built with Processing as a class project. Navigate through the maze using arrow keys, avoid walls, and reach the exit to win.
 
+## Screenshot
+
+![Robot Maze Game showing the robot and maze](Gameplay.png)
+
 ## Features
 
 - Keyboard-controlled robot
