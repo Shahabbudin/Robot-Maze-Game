@@ -19,7 +19,7 @@ A robot maze game built with Processing as a class project. Navigate through the
 
 1. Download this repository using **Code → Download ZIP**.
 2. Extract the ZIP file.
-3. Open `Robot-Maze-Game/Robot-Maze-Game.pde` in Processing.
+3. Open `RobotMazeGame/RobotMazeGame.pde` in Processing.
 4. Keep `background.jpg` in the same folder as the sketch.
 5. Click **Run**.
 
